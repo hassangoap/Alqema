@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alqemma-books-training-tanta.mohamed-ali3205970.chatgpt.site/sitemap.xml
